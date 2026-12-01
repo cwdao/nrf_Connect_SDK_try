@@ -1,0 +1,19 @@
+---
+description: Git commit messages use an English subject and a Chinese body
+alwaysApply: true
+---
+
+# Git 提交说明
+
+创建提交时，说明必须是「英文标题 + 中文正文」。
+
+- 第一行是英文标题，概括这次改动，建议 50 个字符左右，使用祈使句。可用 `feat`、`fix`、`docs` 这类前缀。
+- 空一行后写中文正文，说明为什么改、改了什么。有多项改动时用短列表。
+- 不要只写英文标题，也不要用中文做标题。
+
+```
+feat(ipt): set CS TX power to the nRF54L15 maximum
+
+将 331ipt 的发射功率设为 nRF54L15 硬件上限 +8 dBm。
+控制器默认功率从 0 dBm 提高，信道探测功率上限与芯片上限对齐。
+```
